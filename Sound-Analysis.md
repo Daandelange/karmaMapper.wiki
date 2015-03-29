@@ -17,6 +17,7 @@ All people involved in the audio analysis part:
 We aim to make it run on a [raspberryPi](http://www.raspberrypi.org/).  
 It has no sound input so will need either a GPIO sound card or a USB sound card which seems to be cheaper.  
  - [MCP3002 Dual Channel ADC](http://skpang.co.uk/blog/archives/615) (cheap DIY solution)
+ - [List of RPi-compatible USB sound cards](http://elinux.org/RPi_VerifiedPeripherals#USB_Sound_Cards)
 
 # Networking
 [PulseAudio](http://www.freedesktop.org/wiki/Software/PulseAudio/) analyse and transform audio streams by intercepting it between software and hardware. [ [Rpi compatible](http://dbader.org/blog/crackle-free-audio-on-the-raspberry-pi-with-mpd-and-pulseaudio) ]
@@ -57,5 +58,4 @@ Alternatively, it could be nice to experiment with extracting other variables th
 
 # MIR Libraries
  - [Lib Aubio](http://aubio.org/): onSet detection - beat tracking - tempo tracking -  frequency tracking
-
 
