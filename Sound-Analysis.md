@@ -15,7 +15,8 @@ All people involved in the audio analysis part:
 
 # Hardware
 We aim to make it run on a [raspberryPi](http://www.raspberrypi.org/).  
-It has no sound input so will need either a GPIO sound card or a USB sound card which seems to be cheaper.
+It has no sound input so will need either a GPIO sound card or a USB sound card which seems to be cheaper.  
+ - [MCP3002 Dual Channel ADC](http://skpang.co.uk/blog/archives/615) (cheap DIY solution)
 
 # Networking
 [PulseAudio](http://www.freedesktop.org/wiki/Software/PulseAudio/) analyse and transform audio streams by intercepting it between software and hardware. [ [Rpi compatible](http://dbader.org/blog/crackle-free-audio-on-the-raspberry-pi-with-mpd-and-pulseaudio) ]
