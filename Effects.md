@@ -3,9 +3,14 @@ They can also `#include` to other components such as the `musicAnalyser` so you 
 
 Please keep performance and optimisation in mind and prefer to do computing power consuming tasks in the GPU so it doesn't affect the main program performance too much.
 
+Feel free to include or not your custom effects. The ones included in the repository serve for examples and sample.
 
 ## Structure
-
+ - **Files**  
+__Effects__ are stored in [`src/effects/myEffect.cpp`](https://github.com/Karma-Kusala/karmaMapper/tree/master/src/effects) together with its `myEffect.h` file.  __Subclasses/dependencies__ can be included in the same file or in separate files. Please name them according to your effect like `src/effects/myEffectSubClass.cpp` + `myEffectSubClass.h`  
+If you effect needs __data ressources__, please store them in [`bin/data/effects/myEffect/`](https://github.com/Karma-Kusala/karmaMapper/tree/master/bin/data/effects)  
+ - **Code**  
+_(todo)_
 
 ## Libraries
 A list with some graphic libraries that could be included as effects for animation purposes:  
