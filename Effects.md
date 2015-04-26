@@ -16,4 +16,4 @@ _(todo)_
 A list with some graphic libraries and techniques that could be included as effects for animation purposes:  
  - [SuperFormula](http://en.wikipedia.org/wiki/Superformula) ([article](http://dataisnature.com/data01/index.php?paged=11), [music video demonstration](https://vimeo.com/1802478), [another animation](https://vimeo.com/9805855), [OF SuperFormula 3D implementation](https://github.com/kamend/Superformula3d/), [a 2D shader based of implementation](https://github.com/chimanaco/ofStudies/tree/master/021_superFormula2DTween))
  - [Celular Automata](http://en.wikipedia.org/wiki/Cellular_automaton)  
- - [Lissajous Waves reacting to sound](https://www.youtube.com/watch?v=rtR63-ecUNo)
+ - [Lissajous Waves reacting to sound](https://www.youtube.com/watch?v=rtR63-ecUNo) ([explanation](http://www.jerobeamfenderson.net/post/101351329308/how-it-works))
