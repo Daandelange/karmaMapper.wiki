@@ -1,0 +1,13 @@
+# Setup
+Here's how to setup the project and get it to compile/run it.
+## Hardware
+The karmaMapper is meant to run on a _heavy_ computer with a good CPU/GPU/RAM, but any decent computer on MAC/WINDOWS/LINUX should be able to run it.  
+Some dependencies (the music analyser, a GUI, etc) can run on standalone computer like [rpi](https://www.raspberrypi.org/) (and communicate with OSC over a LAN network. Of course you can also run them all on the same computer.
+## Openframeworks
+[Download & install OpenFrameworks](http://openframeworks.cc/download/)  
+`cd /my/dir/to/OF/apps/myApps` then  
+`git clone https://github.com/Karma-Kusala/karmaMapper/`
+
+Please also install the following **ofxAddons**:  
+- [ofxTrueTypeFontUC](https://github.com/hironishihara/ofxTrueTypeFontUC/)
+- [ofxAbletonLiveSet](https://github.com/satoruhiga/ofxAbletonLiveSet)
