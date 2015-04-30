@@ -11,3 +11,4 @@ Some dependencies (the music analyser, a GUI, etc) can run on standalone compute
 Please also install the following **ofxAddons**:  
 - [ofxTrueTypeFontUC](https://github.com/hironishihara/ofxTrueTypeFontUC/)
 - [ofxAbletonLiveSet](https://github.com/satoruhiga/ofxAbletonLiveSet)
+- [ofxOSC](https://github.com/openframeworks/openFrameworks/tree/master/addons/ofxOsc) - Already included in OpenFrameworks, but you have to set your project's **header search paths** to: `$(OF_PATH)/addons/ofxOsc/libs/oscpack/src` and `$(OF_PATH)/addons/ofxOsc/src`.
