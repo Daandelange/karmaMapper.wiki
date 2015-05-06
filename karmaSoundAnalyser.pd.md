@@ -2,6 +2,7 @@
 This is a standalone sound analyser based on PureData Extended.  
 Spreads MIR data over a LAN network using OSC.  
 The `.pd` patch is located in [`/utilities/karmaSoundAnalyser.pd`](https://github.com/Karma-Kusala/karmaMapper/tree/master/utilities)
+![karma Kusala Pure Data Sound Analyser](https://raw.githubusercontent.com/Karma-Kusala/karmaMapper/master/utilities/karmaSoundAnalyser/karmaSoundAnalyser.png)
 
 ## Required
 It should run on Windows, Linux and Mac. Even Raspberry Pi should be able to run it.  
