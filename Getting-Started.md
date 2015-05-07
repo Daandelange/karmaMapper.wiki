@@ -11,7 +11,8 @@ Some dependencies (the music analyser, a GUI, etc) can run on standalone compute
 Please also install the following **ofxAddons**:  
 - [ofxAbletonLiveSet](https://github.com/satoruhiga/ofxAbletonLiveSet)
 - [ofxUI](https://github.com/rezaali/ofxUI/)  
-- [ofxTextBox](https://github.com/toruurakawa/ofxTextBox), depends on [ofxTrueTypeFontUC](https://github.com/hironishihara/ofxTrueTypeFontUC/) 
+- [ofxTextBox](https://github.com/toruurakawa/ofxTextBox), depends on [ofxTrueTypeFontUC](https://github.com/hironishihara/ofxTrueTypeFontUC/)  
+- [ofxVLCRemote](https://github.com/runemadsen/ofxVLCRemote) _(also enable the RC interface in `VLC < Preferences < Show All < Main Interfaces`)_
 
 The following required addons are already included in OpenFrameworks:  
 - [ofxXmlSettings](http://openframeworks.cc/documentation/ofxXmlSettings/ofxXmlSettings.html) _(already included in OF)_  
