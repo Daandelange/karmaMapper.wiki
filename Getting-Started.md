@@ -9,6 +9,11 @@ Some dependencies (the music analyser, a GUI, etc) can run on standalone compute
 `git clone https://github.com/Karma-Kusala/karmaMapper/`
 
 Please also install the following **ofxAddons**:  
-- [ofxTrueTypeFontUC](https://github.com/hironishihara/ofxTrueTypeFontUC/)
 - [ofxAbletonLiveSet](https://github.com/satoruhiga/ofxAbletonLiveSet)
-- [ofxOSC](https://github.com/openframeworks/openFrameworks/tree/master/addons/ofxOsc) - Already included in OpenFrameworks, but you have to set your project's **header search paths** to: `$(OF_PATH)/addons/ofxOsc/libs/oscpack/src` and `$(OF_PATH)/addons/ofxOsc/src`.
+- [ofxUI](https://github.com/rezaali/ofxUI/)  
+- [ofxTextBox](https://github.com/toruurakawa/ofxTextBox), depends on [ofxTrueTypeFontUC](https://github.com/hironishihara/ofxTrueTypeFontUC/) 
+
+The following required addons are already included in OpenFrameworks:  
+- [ofxXmlSettings](http://openframeworks.cc/documentation/ofxXmlSettings/ofxXmlSettings.html) _(already included in OF)_  
+- [ofxAssimpModelLoader](http://openframeworks.cc/documentation/ofxAssimpModelLoader/ofxAssimpModelLoader.html)  
+- [ofxOSC](https://github.com/openframeworks/openFrameworks/tree/master/addons/ofxOsc) - Already included in OpenFrameworks, but you have to set your project's **header search paths** to: `$(OF_PATH)/addons/ofxOsc/libs/oscpack/src` and `$(OF_PATH)/addons/ofxOsc/src`.  
