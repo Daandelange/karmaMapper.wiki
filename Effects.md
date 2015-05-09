@@ -18,3 +18,4 @@ A list with some graphic libraries, sample code and techniques that could be inc
  - [Celular Automata](http://en.wikipedia.org/wiki/Cellular_automaton)  
  - [Lissajous Waves reacting to sound](https://www.youtube.com/watch?v=rtR63-ecUNo) ([explanation](http://www.jerobeamfenderson.net/post/101351329308/how-it-works))
  - [Animus Visualiser](https://github.com/codygibb/animus-visualizer) ([video](https://vimeo.com/126428391))
+ - Some libraries from [Neil Mendoza](http://www.neilmendoza.com/code/) (ofxPostProcessing, etc.)
