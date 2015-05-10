@@ -7,6 +7,7 @@ We could expand this tool (a fork already has a GUI track element) with other fu
 
 ## Similar tools
 These projects can be useful for code snippets or architecture ideas.  
-- [ofxOpenVJ](https://github.com/benMcChesney/ofxOpenVJ) - VJing tool.
-- [Little Projection Mapping Tool](https://github.com/hvfrancesco/lpmt) - Mapping tool.
+- [ofxOpenVJ](https://github.com/benMcChesney/ofxOpenVJ) - VJing tool
+- [Little Projection Mapping Tool](https://github.com/hvfrancesco/lpmt) - Mapping tool
 - [Duration](https://github.com/YCAMInterlab/Duration) - Remote Control Tool
+- [Kibio](https://github.com/kibio/kibio) - Easy to use Mapping tool [inprogress]
