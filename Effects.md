@@ -22,5 +22,5 @@ A list with some graphic libraries, sample code and techniques that could be inc
 
 ## Media Client + Server for video streaming
 It would be awesome to be able to stream video to a RaspberryPi computer which you can tape to a video projector.  
-- MediaPlayer_server](https://github.com/joanielemercier/MediaPlayer_server) + [MediaPlayer_client](https://github.com/joanielemercier/MediaPlayer_client)  
+- [MediaPlayer_server](https://github.com/joanielemercier/MediaPlayer_server) + [MediaPlayer_client](https://github.com/joanielemercier/MediaPlayer_client)  
 - [piWall](http://www.piwall.co.uk/)
