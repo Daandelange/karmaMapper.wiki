@@ -5,6 +5,9 @@ Please keep performance and optimisation in mind and prefer to do computing powe
 
 Feel free to include or not your custom effects. The ones included in the repository serve for examples and sample.
 
+_Note_:  
+This [post about "equalizer" rendering](http://forum.openframeworks.cc/t/stardust-openframeworks-equalizer/19619) might be interesting.
+
 ## Structure
  - **Files**  
 __Effects__ are stored in [`src/effects/myEffect.cpp`](https://github.com/Karma-Kusala/karmaMapper/tree/master/src/effects) together with its `myEffect.h` file.  __Subclasses/dependencies__ can be included in the same file or in separate files. Please name them according to your effect like `src/effects/myEffectSubClass.cpp` + `myEffectSubClass.h`  
