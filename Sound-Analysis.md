@@ -50,7 +50,8 @@ Alternatively, it could be nice to experiment with extracting other variables th
  - [PureData](https://puredata.info/) ( [see this demo video](https://vimeo.com/84516862) ) (opensource Nodal sound programming interface)
  - [SuperCollider](http://supercollider.sourceforge.net/) - opensource c++ audio framework
  - Directly within [OpenFrameworks](http://openframeworks.cc/) ? ( [audioIn() event callback](http://openframeworks.cc/documentation/sound/ofSoundStream.html) )
- - [Sensomusic Usine](http://www.sensomusic.com/) [proprietary software] ( see [FX23’s video](https://www.youtube.com/watch?v=jyvkzBjq2UA) )
+ - [Sensomusic Usine](http://www.sensomusic.com/) [proprietary software] ( see [FX23’s video](https://www.youtube.com/watch?v=jyvkzBjq2UA) )  
+ - [Ethno Tegh::Splash](https://vimeo.com/81874801) - Sound visualiser + analyser tool (proprietary?)
 
 
 # MIR Ressources // Docs
@@ -58,4 +59,3 @@ Alternatively, it could be nice to experiment with extracting other variables th
 
 # MIR Libraries
  - [Lib Aubio](http://aubio.org/): onSet detection - beat tracking - tempo tracking -  frequency tracking
-
