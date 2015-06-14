@@ -11,3 +11,4 @@ These projects can be useful for code snippets or architecture ideas.
 - [Little Projection Mapping Tool](https://github.com/hvfrancesco/lpmt) - Mapping tool
 - [Duration](https://github.com/YCAMInterlab/Duration) - Remote Control Tool
 - [Kibio](https://github.com/kibio/kibio) - Easy to use Mapping tool [inprogress]
+- [enigma-Tegh](http://www.ethnotekh.com/project/enigma-tekh/) - Real-time interactive proprietary mapping project
