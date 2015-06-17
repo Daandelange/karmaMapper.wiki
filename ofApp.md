@@ -15,3 +15,4 @@ These projects can be useful for code snippets or architecture ideas.
 ## Similar Applications
 - [enigma-Tegh](http://www.ethnotekh.com/project/enigma-tekh/) - A real-time interactive mapping project  
 - [Fenêtre sur Cour](http://www.feesdhiver.fr/LABO/fenetre.htm) by Erik Lorré - A social art installation with an interactive real-time video projection.  
+- [Temps Réels] by Etienne Bernardot and Stéphane Bissières - Video-show mixing digital art with an analog water effect in real-time.
