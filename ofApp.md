@@ -11,4 +11,7 @@ These projects can be useful for code snippets or architecture ideas.
 - [Little Projection Mapping Tool](https://github.com/hvfrancesco/lpmt) - Mapping tool
 - [Duration](https://github.com/YCAMInterlab/Duration) - Remote Control Tool
 - [Kibio](https://github.com/kibio/kibio) - Easy to use Mapping tool [inprogress]
-- [enigma-Tegh](http://www.ethnotekh.com/project/enigma-tekh/) - Real-time interactive proprietary mapping project
+
+## Similar Applications
+- [enigma-Tegh](http://www.ethnotekh.com/project/enigma-tekh/) - A real-time interactive mapping project  
+- [Fenêtre sur Cour](http://www.feesdhiver.fr/LABO/fenetre.htm) by Erik Lorré - A social art installation with an interactive real-time video projection.  
