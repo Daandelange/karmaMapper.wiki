@@ -10,7 +10,7 @@ Being familiar with how computers handle sound can be useful. (audio buffers, wi
 All people involved in the audio analysis part:  
  - Daan		Dev  
  - FX23		Psytrance Analysis Techniques (Discussions)  
- -  
+ - Kévin Pouget	Dev  
 
 
 # Hardware
@@ -51,7 +51,8 @@ Alternatively, it could be nice to experiment with extracting other variables th
  - [SuperCollider](http://supercollider.sourceforge.net/) - opensource c++ audio framework
  - Directly within [OpenFrameworks](http://openframeworks.cc/) ? ( [audioIn() event callback](http://openframeworks.cc/documentation/sound/ofSoundStream.html) )
  - [Sensomusic Usine](http://www.sensomusic.com/) [proprietary software] ( see [FX23’s video](https://www.youtube.com/watch?v=jyvkzBjq2UA) )  
- - [Ethno Tegh::Splash](https://vimeo.com/81874801) - Sound visualiser + analyser tool (proprietary?)
+ - [Ethno Tegh::Splash](https://vimeo.com/81874801) - Sound visualiser + analyser tool (proprietary?)  
+ - [Essentia Algorithms](http://essentia.upf.edu/documentation/algorithms_reference.html) ( [OF Wrapper](https://github.com/leozimmerman/ofxAudioAnalyzer) )  - Algorithms for real time sound analysis.
 
 
 # MIR Ressources // Docs
