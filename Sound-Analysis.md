@@ -8,9 +8,9 @@ Being familiar with how computers handle sound can be useful. (audio buffers, wi
 
 # Collaborators
 All people involved in the audio analysis part:  
- - Daan		Dev  
- - FX23		Psytrance Analysis Techniques (Discussions)  
- - Kévin Pouget	Dev  
+ - Daan		- Dev  
+ - FX23		- Psytrance Analysis Techniques (Discussions)  
+ - Kévin Pouget	- Dev  
 
 
 # Hardware
@@ -20,7 +20,9 @@ It has no sound input so will need either a GPIO sound card or a USB sound card 
  - [List of RPi-compatible USB sound cards](http://elinux.org/RPi_VerifiedPeripherals#USB_Sound_Cards)
 
 # Networking
-[PulseAudio](http://www.freedesktop.org/wiki/Software/PulseAudio/) analyse and transform audio streams by intercepting it between software and hardware. [ [Rpi compatible](http://dbader.org/blog/crackle-free-audio-on-the-raspberry-pi-with-mpd-and-pulseaudio) ]
+[PulseAudio](http://www.freedesktop.org/wiki/Software/PulseAudio/) analyse and transform audio streams by intercepting it between software and hardware. [ [Rpi compatible](http://dbader.org/blog/crackle-free-audio-on-the-raspberry-pi-with-mpd-and-pulseaudio) ]  
+
+[ofxOpenVJ's FFT OSC transmitter](https://github.com/benMcChesney/ofxOpenVJ/tree/percy/ofxFFT_to_OSC) (using [ofxFFT_to_OSC](https://github.com/adenine/ofxFFT_to_OSC))
 
 [JackOSX](http://www.jackosx.com/): fast audio routing on mac, virtual microphone (alternative: [Soundflower](https://rogueamoeba.com/freebies/soundflower/) )
 [JackAudio](http://jackaudio.org/downloads/) : same but for linux
