@@ -9,3 +9,5 @@ _Later there could also be a part with class descriptions; some kind of API._
  - **[Effects](https://github.com/Karma-Kusala/karmaMapper/wiki/Effects)**  
  - **[Sound Analysis](https://github.com/Karma-Kusala/karmaMapper/wiki/Sound-Analysis)**  
  - **[karmaSoundAnalyser.pd](https://github.com/Karma-Kusala/karmaMapper/wiki/karmaSoundAnalyser.pd)** - Pd sound analysis over OSC  
+
+Lecollagiste also made a very handy [mapping tools overview page](https://video-mapping-software.zeef.com/fr/le.collagiste).
