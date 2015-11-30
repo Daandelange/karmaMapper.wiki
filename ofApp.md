@@ -12,6 +12,7 @@ These projects can be useful for code snippets or architecture ideas.
 - [Duration](https://github.com/YCAMInterlab/Duration) - Remote Control Tool
 - [Kibio](https://github.com/kibio/kibio) - Easy to use Mapping tool [inprogress]
 - [S.A.R.A.](https://vimeo.com/137466898)  
+- [Splash](https://github.com/paperManu/splash)  
 
 ## Similar Applications
 - [enigma-Tegh](http://www.ethnotekh.com/project/enigma-tekh/) - A real-time interactive mapping project  
