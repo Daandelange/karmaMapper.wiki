@@ -13,6 +13,7 @@ These projects can be useful for code snippets or architecture ideas.
 - [Kibio](https://github.com/kibio/kibio) - Easy to use Mapping tool [inprogress]
 - [S.A.R.A.](https://vimeo.com/137466898)  
 - [Splash](https://github.com/paperManu/splash)  
+- [Praxis Live](http://www.praxislive.org/)  
 
 ## Similar Applications
 - [enigma-Tegh](http://www.ethnotekh.com/project/enigma-tekh/) - A real-time interactive mapping project  
