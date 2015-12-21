@@ -14,6 +14,8 @@ These projects can be useful for code snippets or architecture ideas.
 - [S.A.R.A.](https://vimeo.com/137466898)  
 - [Splash](https://github.com/paperManu/splash)  
 - [Praxis Live](http://www.praxislive.org/)  
+- [Dynamapper](http://dynamapper.net/)  
+- [More extensive listing](https://github.com/quilime/projection-mapping-workshop)  
 
 ## Similar Applications
 - [enigma-Tegh](http://www.ethnotekh.com/project/enigma-tekh/) - A real-time interactive mapping project  
