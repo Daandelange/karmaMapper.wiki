@@ -59,7 +59,9 @@ Alternatively, it could be nice to experiment with extracting other variables th
 
 
 # MIR Ressources // Docs
- - [Music Animation Machine](http://www.musanim.com/mam/hist20.html) - plenty of useful methods for extracting information from music.
+ - [Music Animation Machine](http://www.musanim.com/mam/hist20.html) - plenty of useful methods for extracting information from music.  
+ - [TimbreID](http://williambrent.conflations.com/pages/research.html#timbreID) for Pd.  
+ - [Sound Analyser](https://github.com/adamstark/Sound-Analyser) audio plugin (sends trough OSC).  
 
 # MIR Libraries
  - [Lib Aubio](http://aubio.org/): onSet detection - beat tracking - tempo tracking -  frequency tracking
