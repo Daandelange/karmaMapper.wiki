@@ -15,6 +15,8 @@ These projects can be useful for code snippets or architecture ideas.
 - [Splash](https://github.com/paperManu/splash)  
 - [Praxis Live](http://www.praxislive.org/)  
 - [Dynamapper](http://dynamapper.net/)  
+- [VideoDromm](http://videodromm.github.io/documentation/)  
+- [TouchVIZ](http://hexler.net/software/touchviz)  
 - [More extensive listing](https://github.com/quilime/projection-mapping-workshop)  
 
 ## Similar Applications
