@@ -17,6 +17,7 @@ These projects can be useful for code snippets or architecture ideas.
 - [Dynamapper](http://dynamapper.net/)  
 - [VideoDromm](http://videodromm.github.io/documentation/)  
 - [TouchVIZ](http://hexler.net/software/touchviz)  
+- [Rulr](https://rulr.hackpad.com/) - Toolset for calibrating and projecting with OF.  
 - [More extensive listing](https://github.com/quilime/projection-mapping-workshop)  
 
 ## Similar Applications
