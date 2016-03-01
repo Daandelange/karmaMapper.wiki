@@ -18,9 +18,13 @@ These projects can be useful for code snippets or architecture ideas.
 - [VideoDromm](http://videodromm.github.io/documentation/)  
 - [TouchVIZ](http://hexler.net/software/touchviz)  
 - [Rulr](https://rulr.hackpad.com/) - Toolset for calibrating and projecting with OF.  
+- [ofxPiMapper](https://github.com/kr15h/ofxPiMapper) - Openframeworks App designed for the RPI.
+- [VirtualMapper](https://github.com/baku89/VirtualMapper) - An OF app to preview videos on 3D shapes.  
+- [PocketVJ](http://www.pocketvj.com/) - A complete mapping toolset running on an RPI, controllable from many places.  
 - [More extensive listing](https://github.com/quilime/projection-mapping-workshop)  
+- [More on Projection Mapping Central](http://projection-mapping.org/software/)  
 
 ## Similar Applications
 - [enigma-Tegh](http://www.ethnotekh.com/project/enigma-tekh/) - A real-time interactive mapping project  
 - [Fenêtre sur Cour](http://www.feesdhiver.fr/LABO/fenetre.htm) by Erik Lorré - A social art installation with an interactive real-time video projection.  
-- [Temps Réels](http://www.feesdhiver.fr/LABO/tempsreels.htm) by Etienne Bernardot and Stéphane Bissières - Video-show mixing digital art with an analog water effect in real-time.
+- [Temps Réels](http://www.feesdhiver.fr/LABO/tempsreels.htm) by Etienne Bernardot and Stéphane Bissières - Video-show mixing digital art with an analog water effect in real-time.  
