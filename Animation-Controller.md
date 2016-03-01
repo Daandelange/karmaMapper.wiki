@@ -5,7 +5,8 @@ It also handles the instantiation of certain components such as the music analys
 
 Useful ressources:
  - [ofxOSCMessage Doc](http://openframeworks.cc/documentation/ofxOsc/y.html)
- - [ofEvents Doc](http://openframeworks.cc/documentation/events/ofEvent.html) (also see the OF examples folder)
+ - [ofEvents Doc](http://openframeworks.cc/documentation/events/ofEvent.html) (also see the OF examples folder)  
+ - [OSC control library in HTMML5](http://nexusosc.com/)  
 ***
 
 ## Control Modes
