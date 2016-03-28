@@ -28,3 +28,4 @@ These projects can be useful for code snippets or architecture ideas.
 - [enigma-Tegh](http://www.ethnotekh.com/project/enigma-tekh/) - A real-time interactive mapping project  
 - [Fenêtre sur Cour](http://www.feesdhiver.fr/LABO/fenetre.htm) by Erik Lorré - A social art installation with an interactive real-time video projection.  
 - [Temps Réels](http://www.feesdhiver.fr/LABO/tempsreels.htm) by Etienne Bernardot and Stéphane Bissières - Video-show mixing digital art with an analog water effect in real-time.  
+- [Mur-mur](http://m-u-r-m-u-r.me/story/) - For audio-reactive installations and projections. #OF [GIT](https://github.com/v3ga/murmur)  
