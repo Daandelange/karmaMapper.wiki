@@ -21,6 +21,7 @@ These projects can be useful for code snippets or architecture ideas.
 - [ofxPiMapper](https://github.com/kr15h/ofxPiMapper) - Openframeworks App designed for the RPI.
 - [VirtualMapper](https://github.com/baku89/VirtualMapper) - An OF app to preview videos on 3D shapes.  
 - [PocketVJ](http://www.pocketvj.com/) - A complete mapping toolset running on an RPI, controllable from many places.  
+- [Fugio](https://github.com/bigfug/Fugio/) - Nodal VJing tool. ( [Website](http://www.bigfug.com/software/fugio/) )
 - [More extensive listing](https://github.com/quilime/projection-mapping-workshop)  
 - [More on Projection Mapping Central](http://projection-mapping.org/software/)  
 
