@@ -53,7 +53,7 @@ Alternatively, it could be nice to experiment with extracting other variables th
  - [SuperCollider](http://supercollider.sourceforge.net/) - opensource c++ audio framework
  - Directly within [OpenFrameworks](http://openframeworks.cc/) ? ( [audioIn() event callback](http://openframeworks.cc/documentation/sound/ofSoundStream.html) )
  - [Sensomusic Usine](http://www.sensomusic.com/) [proprietary software] ( see [FX23’s video](https://www.youtube.com/watch?v=jyvkzBjq2UA) )  
- - [Ethno Tegh::Splash](https://vimeo.com/81874801) - Sound visualiser + analyser tool (proprietary?)  
+ - [Ethno Tekh::Splash](https://vimeo.com/81874801) or [DataRacket](http://www.ethnotekh.com/software/data-racket/) - Analyse audio streams, send via OSC - Sound visualiser + analyser tool (proprietary?)  
  - [Essentia Algorithms](http://essentia.upf.edu/documentation/algorithms_reference.html) ( [OF Wrapper](https://github.com/leozimmerman/ofxAudioAnalyzer) )  - Algorithms for real time sound analysis. 
  - [libPD OpenFrameworks wrapper](https://github.com/danomatika/ofxPd) - Load `.pd` patches in OF.
 
